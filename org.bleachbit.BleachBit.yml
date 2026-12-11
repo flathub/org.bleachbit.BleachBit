@@ -33,8 +33,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/bleachbit/bleachbit.git
-        tag: v6.0.6
-        commit: 5dad07382af9d1ad0f713ae5734c24f4d8b82efc
+        tag: v6.0.7
+        commit: e13bb299ee800d5afca48eb621878ff279769478
         x-checker-data:
           type: anitya
           project-id: 200
